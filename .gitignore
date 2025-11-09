@@ -1,0 +1,44 @@
+# OS / Environment
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Python environment
+.env
+.venv
+env/
+venv/
+.ipynb_checkpoints/
+*.egg-info/
+*.egg
+*.log
+
+# Jupyter / Colab
+*.ipynb_checkpoints
+*.sqlite
+*.db
+
+# Data and models
+data/
+datasets/
+*.csv
+*.json
+*.xlsx
+*.parquet
+*.zip
+*.tar.gz
+*.h5
+*.pkl
+*.pt
+*.bin
+models/
+checkpoints/
+outputs/
+results/
+
+# IDE
+.vscode/
+.idea/
